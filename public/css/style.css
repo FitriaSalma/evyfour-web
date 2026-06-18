@@ -1,0 +1,162 @@
+.jumbotron {
+  height: 610px;
+  background-image: url(/img/lensa.jpg);
+  background-position: center;
+}
+.home-video {
+  width: 100%; 
+  height: 100%;
+  overflow: hidden;
+  /* width: 560px; 
+  height: 315px; */
+}
+.video {
+  height: 315px;
+}
+.position-sticky {
+  position: sticky !important;
+  box-sizing: border-box;
+}
+
+.navbar {
+  transition: all 0.5s;
+}
+a {
+  color: black;
+  text-decoration: none;
+}
+.card-img {
+  height: 200px;
+  width: 100%;
+  background-position: center;
+  object-fit: cover;
+}
+
+.card-img-left {
+  background-size: cover;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* h1 {
+  margin-bottom: 5px;
+} */
+
+/* large size */
+@media (min-width: 992px) {
+  /* .jumbotron {
+    margin-top: -60px;
+    padding-top: 60px;
+    margin-bottom: 100px !important;
+  } */
+  
+  
+  
+}
+
+/* medium size */
+@media (min-width: 768px) {
+  .jumbotron {
+    margin-top: -60px;
+    padding-top: 60px;
+    margin-bottom: 100px !important;
+  }
+
+  .mh{
+    margin-top: 5px !important;
+  }
+  .hruj{
+    border: none;
+  }
+
+  .card-img-left {
+    width: 800px;
+    height: 100%;
+    
+  }
+  .side-content {
+    margin-top: 5px;
+  }
+  .service-panel {
+    box-shadow: 0 3px 20px black;
+  }
+}
+
+/* small size */
+@media (max-width: 991px) {
+  .navbar {
+    background-color: rgb(33,37,41);
+  }
+  
+  .service-panel {
+    position: relative;
+  }
+  .card-title {
+    font-size: 80%;
+  }
+  .dates {
+    font-size: x-small;
+  }
+  .home-video{
+    padding-top: 50px;
+  }
+}
+@media (max-width: 383px) {
+  .home-video{
+    padding-top: 80px;
+  }
+}
+
+/* smaller size */
+@media (max-width: 767px) {
+  .jumbotron {
+    height: 550px;
+  }
+  .con-text {
+    height: 155px;
+    margin-bottom: 20px !important;
+  }
+  .home-content {
+    margin-top: 180px;
+  }
+  .mh {
+    margin-top: 4rem !important;
+  }
+  .video {
+    height: 280px;
+    margin-top: 0 !important;
+  }
+  .card-img-left {
+    width: 100%;
+    height: 200px;
+  }
+  .card-title {
+    font-size: medium;
+  }
+  .rounded-start {
+    border-radius: 0.375rem 0.375rem 0 0 !important;
+  }
+  .dates {
+    font-size: medium;
+  }
+}
+
+@media (max-width: 575px) {
+  .home-content {
+    margin-top: 530px;
+  }
+}
+/* .jumbotron .container {
+  position: relative;
+  z-index: 1;
+}
+.jumbotron::after {
+  content: '';
+  display: block;
+  width: 100%;
+  height: 80%;
+  background-image: linear-gradient(to top, rgba(0,0,0,1), rgba(0,0,0,0));
+  position: absolute;
+  bottom: 100px;
+  left: 0;
+} */
